@@ -3,6 +3,7 @@
 MSA v1.2 introduced the _auto-update_-feature.
 
 
+### Server
 
 ```javascript
 {
