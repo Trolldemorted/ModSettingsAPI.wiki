@@ -54,7 +54,7 @@ self.ms.write()
 1) use the DAAPI to send the dict to your flash object (or pass it somehow else), and save it there
 2) read from the as3 object just like you did in python
 
-```actionscript
+```ActionScript
 public function as_setMultilinedConfig(param1: Object): void {
     TankCarouselUI.config = param1;
 }
