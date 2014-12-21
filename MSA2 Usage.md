@@ -45,6 +45,6 @@ print self.ms.modsettings['premiumFilter']
 ```
 
 if you have written data into the dict you may call write() to save them to the disc:
-```
+```python
 self.ms.write()
 ```
