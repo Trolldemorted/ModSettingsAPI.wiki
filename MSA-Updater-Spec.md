@@ -1,9 +1,21 @@
-## Updating API
+# Auto-Update API
 
 MSA v1.2 introduced the _auto-update_-feature.
 
 
+## Usage
+
+### Mod
+
+provide a valid update-url when instantiating your MSA2 object:
+
+```python
+msa = ModSettingsAPI2(modname="ModSettings", authors="4lCapwn, CS2001", defaultsettings=defset,updateurl="http://mods.wottools.com/files/MSA/MSAVersion.php",homeurl="http://forum.worldoftanks.eu/index.php?/topic/363138-092-modsettings-api-v115-beta-release-by-4lcapwn-and-cs2001/")
+```
+
 ### Server
+
+Your update server has to deliver a json file like this when _updateurl_ is requested via HTTP GET:
 
 ```javascript
 {
