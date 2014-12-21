@@ -48,3 +48,19 @@ if you have written data into the dict you may call write() to save them to the 
 ```python
 self.ms.write()
 ```
+
+## Reading/Writing in Flash
+
+1) use the DAAPI to send the dict to your flash object (or pass it somehow else), and save it there
+2) read from the as3 object just like you did in python
+
+```actionscript
+public function as_setMultilinedConfig(param1: Object): void {
+    TankCarouselUI.config = param1;
+}
+
+protected override function updateScopeWidth(): void {
+    this.scopeWidth = Math.ceil(_renderers.length / TankCarouselUI.config.rowCount) * this.slotWidth * TankCarouselUI.config.scaleFactor + this.margin * 2;
+    return;
+}
+```
