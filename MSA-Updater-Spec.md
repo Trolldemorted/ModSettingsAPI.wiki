@@ -1,3 +1,9 @@
+## Updating API
+
+MSA v1.2 introduced the _auto-update_-feature.
+
+
+
 ```javascript
 {
     "version": "1.1.5",
