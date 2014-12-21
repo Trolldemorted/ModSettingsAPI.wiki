@@ -12,7 +12,7 @@ World of Tank's python environment does not support handling HTTPS requests. We 
 
 ### Mod
 
-provide a valid update-url when instantiating your MSA2 object:
+Provide a valid update-url when instantiating your MSA2 object and you are ready to go. MSA will update your mod automatically when you push a new version to your webserver.
 
 ```python
 msa = ModSettingsAPI2(modname="ModSettings", authors="4lCapwn, CS2001", defaultsettings=defset,updateurl="http://mods.wottools.com/files/MSA/MSAVersion.php",homeurl="http://forum.worldoftanks.eu/index.php?/topic/363138-092-modsettings-api-v115-beta-release-by-4lcapwn-and-cs2001/")
