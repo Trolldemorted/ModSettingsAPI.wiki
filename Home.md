@@ -7,7 +7,11 @@ ModSettings modifies WoT's hangar settings-window and adds a new tab for mods. t
 * ModSettings provides a session-persistant storage of settings
 
 
-## ModSettingsAPI guides for Modders
+## ModSettingsAPI informations for Modders
+
+### Deprecated functions
+
+[ModSettingsAPI("MultilinedTankCarousel","4lCapwn, CS2001",defset)](wiki/ModSettingsAPI1)
 
 ### Guides (with code snippets)
 
