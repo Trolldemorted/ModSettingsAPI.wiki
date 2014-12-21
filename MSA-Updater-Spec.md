@@ -3,6 +3,11 @@
 MSA v1.2 introduced the _auto-update_-feature.
 
 
+# Known issues
+
+World of Tank's python environment does not support handling HTTPS requests. We may find a workaround for this, post suggestions if you like (e.g. using IE in the background).
+
+
 ## Usage
 
 ### Mod
