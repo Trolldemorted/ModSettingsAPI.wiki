@@ -7,6 +7,15 @@ ModSettings modifies WoT's hangar settings-window and adds a new tab for mods. t
 * ModSettings provides a session-persistant storage of settings
 
 
+## ModSettingsAPI guides for Modders
+
+# Guides (with code snippets)
+
 [Quick Guide to use MSA as a persistent settings storage](wiki/MSA2 Usage)
 
 [Quick Guide to MSA's Updating Feature](wiki/MSA2 Updater Usage)
+
+
+# Example projects
+
+TODO
