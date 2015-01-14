@@ -4,7 +4,7 @@
 
 1) import MSA2
 ```python
-from gui.Scaleform.daapi.view.lobby.settings.ModSettings import ModSettingsAPI2
+from gui.Scaleform.daapi.view.lobby.settings.ModSettingsAPI import ModSettingsAPI2
 ```
 
 2) create a dict containing your default settings
