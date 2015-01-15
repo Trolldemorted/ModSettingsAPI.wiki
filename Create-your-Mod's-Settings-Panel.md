@@ -17,4 +17,4 @@ where `getSprite()` **must** return the UI component which will be added to the 
 You also may provide a layout and a localisation dict to MSA2 in python. This is best explained by an example:
 
 
-[Quick Guide to MSA's Updating Feature](wiki/Layout in Python)
+[Layout and Localisation in Python](wiki/Layout and Localisation in Python)
