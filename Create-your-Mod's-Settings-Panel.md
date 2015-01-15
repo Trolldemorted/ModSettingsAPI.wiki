@@ -8,7 +8,13 @@ public interface ModSettingsFlashAPI {
 }
 ```
 where `getSprite()` **must** return the UI component which will be added to the mods tab, and `getModname()` **must** return the same name you used in the MSA2 constructor.
+
 `getSprite()`receives the current settings. Save and update them, MSA will save it if the Apply button is clicked.
 
 
 ### Method B: Define the layout in python
+
+You also may provide a layout and a localisation dict to MSA2 in python. This is best explained by an example:
+
+
+[Quick Guide to MSA's Updating Feature](wiki/Layout in Python)
